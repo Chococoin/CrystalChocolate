@@ -1,3 +1,5 @@
+
+
 # CrystalChocolate 🍫
 CrystalChocolate will be a Standalone electron based program to show the management of the funds given by the early-adopters for the creation of the "Chocosfera.com".
 The first version is connected to the API Kraken's account of the Bit&Nibs project to show the funds saved in that exchange.
@@ -6,7 +8,7 @@ The main idea is to involve developers from all the World to dream, to think and
 
 ## Install CrystalChocolate
 
-CrystalChocolate requires [Node.js](https://nodejs.org/) v4+ to run.
+CrystalChocolate requires [Node.js](https://nodejs.org/) v8+ to run.
 
 ```sh
 $ git clone https://github.com/Chococoin/CrystalChocolate.git
